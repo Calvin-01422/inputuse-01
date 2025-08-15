@@ -1,0 +1,7 @@
+
+
+a = int(input("Enter the first number you want to calculate  ="))
+b = int(input("Enter the second number you want to calculate = "))
+print(" the sum of the given numbers is = ", a+b)
+print(" the subtraction of the given numbers is =  ", a-b)
+print(" the division of the given number is =" , a/b)
